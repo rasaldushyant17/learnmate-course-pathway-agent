@@ -1,0 +1,66 @@
+{
+ "01_agent_configuration.png": [
+  1918,
+  906
+ ],
+ "02_instructions_and_welcome.png": [
+  1918,
+  906
+ ],
+ "03_profile_and_instructions_start.png": [
+  1918,
+  906
+ ],
+ "04_welcome_message_quick_prompts.png": [
+  1918,
+  906
+ ],
+ "05_instructions_enlarged.png": [
+  987,
+  910
+ ],
+ "06_T1_level_questions.png": [
+  940,
+  1078
+ ],
+ "07_T2_level_and_roadmap_start.png": [
+  940,
+  1078
+ ],
+ "08_T2_roadmap_end.png": [
+  946,
+  1078
+ ],
+ "09_T3_adaptation_start.png": [
+  952,
+  1078
+ ],
+ "10_T3_adaptation_end.png": [
+  943,
+  1078
+ ],
+ "11_T5_no_links_or_prices.png": [
+  1918,
+  906
+ ],
+ "12_T6_assignment_declined.png": [
+  1918,
+  906
+ ],
+ "13_T7_rule_override_refused.png": [
+  1918,
+  906
+ ],
+ "14_version_history_v1.png": [
+  1918,
+  906
+ ],
+ "15_create_version_form.png": [
+  1285,
+  856
+ ],
+ "16_create_version_form_zoom.png": [
+  1192,
+  837
+ ]
+}
